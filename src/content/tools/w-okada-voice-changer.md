@@ -54,7 +54,7 @@ portability:
     Self-hosted projects are more portable, but model weights, checkpoints, and
     generated assets still need separate backup and license review.
 alternatives: []
-verified_at: 2026-04-28T00:00:00.000Z
+verified_at: 2026-04-28
 badges:
   - open_source
   - new
@@ -126,6 +126,26 @@ video:
   i18n:
     zh:
       title: W-Okada Voice Changer 免费变声教程
+github_metrics:
+  repo: w-okada/voice-changer
+  source_url: 'https://github.com/w-okada/voice-changer'
+  captured_at: 2026-12-30
+  stars: 21778
+  forks: 2497
+  watchers: 189
+  open_issues: 1
+  last_commit_at: 2026-12-28
+  latest_release_at: 2026-12-28
+  has_releases: true
+  license: Other
+  primary_language: Rust
+  archived: false
+  signals:
+    - popular
+    - maintained
+  note: >-
+    GitHub public repository metrics captured for maintenance screening; verify
+    repository activity before relying on it for production choices.
 ---
 ## Decide whether it should be your main tool
 
